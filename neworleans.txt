@@ -1,0 +1,4 @@
+version=3
+name=1.2
+link=https://github.com/22Ford/app-builds/raw/main/NewOrleansTV-1.2.apk
+notes=Parental lock, Get New Build, and the Back button fix.
