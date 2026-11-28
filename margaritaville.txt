@@ -1,0 +1,4 @@
+version=2
+name=1.1
+link=https://github.com/22Ford/app-builds/raw/main/Margaritaville-1.1.apk
+notes=Parental lock, Get New Build, and the Back button fix.
