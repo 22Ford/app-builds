@@ -1,0 +1,4 @@
+version=10
+name=1.9
+link=https://github.com/22Ford/app-builds/raw/main/ScorpionTV-1.9.apk
+notes=Parental lock, Get New Build, and the Back button fix.
