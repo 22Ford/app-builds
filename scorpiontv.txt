@@ -1,4 +1,4 @@
-version=10
-name=1.9
-link=https://github.com/22Ford/app-builds/raw/main/ScorpionTV-1.9.apk
-notes=Parental lock, Get New Build, and the Back button fix.
+version=11
+name=2.0
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.0/ScorpionTV-2.0.apk
+notes=VLC player, auto fix for channels, sleep timer, 12/24 hour clock and more.
