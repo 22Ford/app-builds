@@ -1,4 +1,4 @@
-version=11
-name=2.0
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.0/ScorpionTV-2.0.apk
-notes=VLC player, auto fix for channels, sleep timer, 12/24 hour clock and more.
+version=14
+name=2.2
+link=https://github.com/22Ford/app-builds/raw/main/ScorpionTV-2.2.apk
+notes=Moving Scorpion intro, show-password eye, smoother scrolling, easier-to-read info bar, account expiry notice, new sound and background.
