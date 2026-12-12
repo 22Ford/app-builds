@@ -1,0 +1,4 @@
+version=6
+name=1.5
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.5/ScorpionTVPlayer-1.5.apk
+notes=Secure connection (https) with http backup, colours everywhere, last channel, preview on/off, even volume, record to USB, new opening sound.
