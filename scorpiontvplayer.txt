@@ -1,4 +1,4 @@
-version=6
-name=1.5
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.5/ScorpionTVPlayer-1.5.apk
-notes=Secure connection (https) with http backup, colours everywhere, last channel, preview on/off, even volume, record to USB, new opening sound.
+version=7
+name=1.6
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.6/ScorpionTVPlayer-1.6.apk
+notes=Sports hub with live scores (Full / Scores only / Off), backup channel when one is down, smoother playback and frame-rate options, notice board, Contact us QR, quieter TV while you talk to the mic.
