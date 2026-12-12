@@ -1,0 +1,4 @@
+version=1
+name=1.0
+link=https://github.com/22Ford/app-builds/releases/download/margaritavilleplayer-1.0/MargaritavillePlayer-1.0.apk
+notes=First Margaritaville Player build: TV guide, sports hub with live scores, backup channel, Contact us QR.
