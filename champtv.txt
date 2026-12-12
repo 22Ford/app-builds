@@ -1,0 +1,4 @@
+version=5
+name=1.4
+link=https://github.com/22Ford/app-builds/releases/download/champtv-1.4/ChampTV-1.4.apk
+notes=Sports hub with live scores (Full / Scores only / Off), backup channel when one is down, smoother playback and frame-rate options, notice board, Contact us QR, quieter TV while you talk to the mic.
