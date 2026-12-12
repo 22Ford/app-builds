@@ -1,4 +1,4 @@
-version=8
-name=1.7
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.7/ScorpionTVPlayer-1.7.apk
-notes=Faster Sports hub (no more freezing or stuck scrolling), finds games in the TV guide too, skips old event names, app always reopens properly.
+version=9
+name=1.8
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.8/ScorpionTVPlayer-1.8.apk
+notes=If a game channel goes down, it jumps to another feed of the same game by itself. Sports screen says Loading scores until the games arrive.
