@@ -1,0 +1,20 @@
+# ZayleeTv Player - CONTROL FILE
+# Change a line, save it on GitHub, and every box picks it up the next time the app opens.
+# Lines starting with # are notes. Delete the # at the start of a line to turn it on.
+
+# Sports hub for everyone: on or off
+sports=on
+
+# Sports picked when someone first installs (they can change their own in Settings)
+# nfl, ncaaf, nhl, nba, ncaab, wnba, mlb, epl, mls, ucl, laliga, ufc
+leagues=nfl,nhl,nba,mlb,epl,ncaaf
+
+# Fix a game that can't find its channel:  match=Team>Channel name
+#match=Leafs>Sportsnet Ontario
+
+# Notice board: shows on every box for 10 seconds when the app opens (once a day)
+#notice=Maintenance tonight 2am to 3am. Sorry for the trouble!
+
+# Contact us: shows as a QR code in Settings > Contact us
+#contact=https://t.me/YOUR_TELEGRAM_NAME
+contact_text=To renew your account or for help, contact us on Telegram.
