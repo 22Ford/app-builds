@@ -1,4 +1,4 @@
-version=9
-name=1.8
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.8/ScorpionTVPlayer-1.8.apk
-notes=If a game channel goes down, it jumps to another feed of the same game by itself. Sports screen says Loading scores until the games arrive.
+version=10
+name=1.9
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.9/ScorpionTVPlayer-1.9.apk
+notes=Search now finds every channel with your word anywhere in the name, and saying pay per view finds all PPV channels.
