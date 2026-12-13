@@ -1,4 +1,4 @@
-version=10
-name=1.9
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-1.9/ScorpionTVPlayer-1.9.apk
-notes=Search now finds every channel with your word anywhere in the name, and saying pay per view finds all PPV channels.
+version=11
+name=2.0
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-2.0/ScorpionTVPlayer-2.0.apk
+notes=Women's college basketball added to the sports hub, all college basketball games now show, and searching pay per view finds every PPV channel.
