@@ -1,0 +1,9 @@
+# Champ Streamz - DNS list (services)
+# One service per line:   Name|scrambled address
+Champ TV|MDgwODpvZm5pLnNuZHRla2Nvci5zLy86cHR0aA==
+TOP DOG|dGlmLnRlZGFjZWNhcHMvLzpwdHRo
+CHAMP STREAMZ|enl4LmFpZGVtZGl2aXYvLzpwdHRo
+Eternal|NzMzNTU6ZXRpcy5zdHNvaHZ0ZS8vOnB0dGg=
+HDHD|MDg6a3QuZGhkaC8vOnB0dGg=
+KSTV|MDgwODpzdS52dHNrLy86cHR0aA==
+Scorpion TV|eGMubm9pcHJvY3MvLzpwdHRo
