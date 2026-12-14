@@ -1,4 +1,4 @@
-version=11
-name=2.0
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-2.0/ScorpionTVPlayer-2.0.apk
-notes=Women's college basketball added to the sports hub, all college basketball games now show, and searching pay per view finds every PPV channel.
+version=12
+name=2.1
+link=https://github.com/22Ford/app-builds/releases/download/phonefix-dec14/ScorpionTVPlayer-2.1.apk
+notes=Phone fix: the left menu now scrolls with your finger, so Settings is always reachable. BACK on the main screen asks before closing the app.
