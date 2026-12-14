@@ -1,0 +1,4 @@
+version=1
+name=1.0
+link=https://github.com/22Ford/app-builds/releases/download/scorpionstreamz-1.0/ScorpionStreamz-1.0.apk
+notes=First build.
