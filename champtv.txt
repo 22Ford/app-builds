@@ -1,4 +1,4 @@
-version=6
-name=1.5
-link=https://github.com/22Ford/app-builds/releases/download/champtv-1.5/ChampTV-1.5.apk
-notes=Women's college basketball added. Sports screen loads much faster: scores show right away, channels fill in a moment later.
+version=7
+name=1.6
+link=https://github.com/22Ford/app-builds/releases/download/phonefix-dec14/ChampTV-1.6.apk
+notes=Phone fix: the left menu now scrolls with your finger, so Settings is always reachable. BACK on the main screen asks before closing the app.
