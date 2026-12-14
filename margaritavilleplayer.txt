@@ -1,4 +1,4 @@
-version=1
-name=1.0
-link=https://github.com/22Ford/app-builds/releases/download/margaritavilleplayer-1.0/MargaritavillePlayer-1.0.apk
-notes=First Margaritaville Player build: TV guide, sports hub with live scores, backup channel, Contact us QR.
+version=2
+name=1.1
+link=https://github.com/22Ford/app-builds/releases/download/phonefix-dec14/MargaritavillePlayer-1.1.apk
+notes=Phone fix: the left menu now scrolls with your finger, so Settings is always reachable. BACK on the main screen asks before closing the app.
