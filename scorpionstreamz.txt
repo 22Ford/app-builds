@@ -1,4 +1,4 @@
-version=2
-name=1.1
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.1/ScorpionStreamz-1.1.apk
-notes=New look: Live TV as channel cards with category tabs, one menu bar on every screen, Movies and Series as big category tiles.
+version=4
+name=1.3
+link=https://github.com/22Ford/app-builds/releases/download/fastsports-dec15/ScorpionStreamz-1.3.apk
+notes=Sports scores now refresh every 30 seconds.
