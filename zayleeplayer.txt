@@ -1,4 +1,4 @@
-version=3
-name=1.2
-link=https://github.com/22Ford/app-builds/releases/download/resellers-dec15/ZayleeTvPlayer-1.2.apk
-notes=New: Catch Up to replay shows that already aired, and a favourites backup in Settings.
+version=4
+name=1.3
+link=https://github.com/22Ford/app-builds/releases/download/fastsports-dec15/ZayleeTvPlayer-1.3.apk
+notes=Sports is much faster: scores show right away and refresh every 30 seconds. Women's college basketball added.
