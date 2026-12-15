@@ -1,4 +1,4 @@
-version=7
-name=1.6
-link=https://github.com/22Ford/app-builds/releases/download/phonefix-dec14/ChampTV-1.6.apk
-notes=Phone fix: the left menu now scrolls with your finger, so Settings is always reachable. BACK on the main screen asks before closing the app.
+version=8
+name=1.7
+link=https://github.com/22Ford/app-builds/releases/download/resellers-dec15/ChampTV-1.7.apk
+notes=New: Catch Up to replay shows that already aired, and a favourites backup in Settings.
