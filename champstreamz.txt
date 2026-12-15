@@ -1,4 +1,4 @@
-version=1
-name=1.0
-link=https://github.com/22Ford/app-builds/releases/download/champstreamz-1.0/ChampStreamz-1.0.apk
-notes=First build.
+version=2
+name=1.1
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.1/ChampStreamz-1.1.apk
+notes=New look: Live TV as channel cards with category tabs, one menu bar on every screen, Movies and Series as big category tiles.
