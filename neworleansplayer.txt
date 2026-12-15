@@ -1,4 +1,4 @@
-version=2
-name=1.1
-link=https://github.com/22Ford/app-builds/releases/download/phonefix-dec14/NewOrleansPlayer-1.1.apk
-notes=Phone fix: the left menu now scrolls with your finger, so Settings is always reachable. BACK on the main screen asks before closing the app.
+version=3
+name=1.2
+link=https://github.com/22Ford/app-builds/releases/download/resellers-dec15/NewOrleansPlayer-1.2.apk
+notes=New: Catch Up to replay shows that already aired, and a favourites backup in Settings.
