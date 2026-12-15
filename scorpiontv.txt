@@ -1,4 +1,4 @@
-version=20
-name=2.3
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.3/ScorpionTV-2.3.apk
-notes=New SPORTS button with live scores and which channel has the game, scores on the info bar while you watch, women's college basketball, and pay per view search.
+version=21
+name=2.4
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.4/ScorpionTV-2.4.apk
+notes=New gold CATCH UP button on the home screen. Sports is much faster: scores show right away and refresh every 30 seconds.
