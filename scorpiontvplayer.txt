@@ -1,4 +1,4 @@
-version=13
-name=2.2
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontvplayer-2.2/ScorpionTVPlayer-2.2.apk
-notes=New: Catch Up to replay shows that already aired, and a favourites backup in Settings.
+version=14
+name=2.3
+link=https://github.com/22Ford/app-builds/releases/download/fastsports-dec15/ScorpionTVPlayer-2.3.apk
+notes=Sports is much faster: scores show right away and refresh every 30 seconds.
