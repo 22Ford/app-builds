@@ -1,4 +1,4 @@
-version=21
-name=2.4
-link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.4/ScorpionTV-2.4.apk
-notes=New gold CATCH UP button on the home screen. Sports is much faster: scores show right away and refresh every 30 seconds.
+version=22
+name=2.5
+link=https://github.com/22Ford/app-builds/releases/download/scorpiontv-2.5/ScorpionTV-2.5.apk
+notes=New gold Multi, Sports and Catch Up buttons. Save and bring back your favourites in Settings > More settings.
