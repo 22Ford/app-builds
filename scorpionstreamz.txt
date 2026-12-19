@@ -1,4 +1,4 @@
-version=7
-name=1.6
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.6/ScorpionStreamz-1.6.apk
-notes=New Sports hub looks (incl. PlayZ), live game preview, game reminders, news ticker, and Movies/Series open Scorpion Vision.
+version=10
+name=1.9
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9/ScorpionStreamz-1.9.apk
+notes=TV Guide Layouts (Smarters, TiviMate/Vader, Gear), see-through Sports hub with levels, league logos, preview fix and sound button.
