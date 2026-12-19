@@ -1,4 +1,4 @@
-version=4
-name=1.3
-link=https://github.com/22Ford/app-builds/releases/download/fastsports-dec15/ChampStreamz-1.3.apk
-notes=Sports scores now refresh every 30 seconds.
+version=7
+name=1.6
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.6/ChampStreamz-1.6.apk
+notes=New Sports hub looks (incl. PlayZ), live game preview, game reminders, news ticker, Switch service button, and Movies/Series open Scorpion Vision.
