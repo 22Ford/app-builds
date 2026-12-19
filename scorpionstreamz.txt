@@ -1,4 +1,4 @@
-version=13
-name=1.9.3
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.3/ScorpionStreamz-1.9.3.apk
-notes=TiviMate guide: smaller player so more of the guide shows, plus a Player button for Small or Full screen (guide floats over the channel).
+version=17
+name=1.9.7
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.7/ScorpionStreamz-1.9.7.apk
+notes=Sports hub: 2 new looks, SportsX and AK-47 (Sports hub > Look). New Logo & intro choices in Settings, and the Scorpion intro is back.
