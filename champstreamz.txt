@@ -1,4 +1,4 @@
-version=10
-name=1.9
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9/ChampStreamz-1.9.apk
-notes=TV Guide Layouts, see-through Sports hub with levels (Off, Light, Medium, Strong), league logos, easier sign-in and Switch account.
+version=11
+name=1.9.1
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.1/ChampStreamz-1.9.1.apk
+notes=New TiviMate guide layout, Sports hub clears itself after 5 seconds (Play/Pause = clear screen), sharper see-through.
