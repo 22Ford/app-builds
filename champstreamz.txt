@@ -1,4 +1,4 @@
-version=9
-name=1.8
-link=https://github.com/22Ford/app-builds/releases/download/champ-1.8/ChampStreamz-1.8.apk
-notes=New TV Guide Layouts (Smarters, Vader, Gear), see-through Sports hub with league logos, easier sign-in and Switch account.
+version=10
+name=1.9
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9/ChampStreamz-1.9.apk
+notes=TV Guide Layouts, see-through Sports hub with levels (Off, Light, Medium, Strong), league logos, easier sign-in and Switch account.
