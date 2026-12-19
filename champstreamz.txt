@@ -1,4 +1,4 @@
-version=7
-name=1.6
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.6/ChampStreamz-1.6.apk
-notes=New Sports hub looks (incl. PlayZ), live game preview, game reminders, news ticker, Switch service button, and Movies/Series open Scorpion Vision.
+version=9
+name=1.8
+link=https://github.com/22Ford/app-builds/releases/download/champ-1.8/ChampStreamz-1.8.apk
+notes=New TV Guide Layouts (Smarters, Vader, Gear), see-through Sports hub with league logos, easier sign-in and Switch account.
