@@ -1,4 +1,4 @@
-version=12
-name=1.9.2
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.2/ChampStreamz-1.9.2.apk
-notes=Sports hub shows today's games only, so the game counts on the league logos match what you see.
+version=13
+name=1.9.3
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.3/ChampStreamz-1.9.3.apk
+notes=TiviMate guide: smaller player so more of the guide shows, plus a Player button for Small or Full screen (guide floats over the channel).
