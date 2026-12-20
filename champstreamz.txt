@@ -1,4 +1,4 @@
-version=18
-name=1.9.8
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.8/ChampStreamz-1.9.8.apk
-notes=Adult channels: Locked groups button at the bottom of the group list (enter your PIN). Sports hub no longer jumps. New Buffer setting in Settings > Player for slow internet.
+version=19
+name=1.9.9
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.9/ChampStreamz-1.9.9.apk
+notes=New Light mode: turns on by itself on Fire Sticks and older boxes so lists don't crash. See Settings > Player > Box power.
