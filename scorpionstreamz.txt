@@ -1,4 +1,4 @@
-version=17
-name=1.9.7
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.7/ScorpionStreamz-1.9.7.apk
-notes=Sports hub: 2 new looks, SportsX and AK-47 (Sports hub > Look). New Logo & intro choices in Settings, and the Scorpion intro is back.
+version=18
+name=1.9.8
+link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.8/ScorpionStreamz-1.9.8.apk
+notes=Adult channels: Locked groups button at the bottom of the group list (enter your PIN). Sports hub no longer jumps. New Buffer setting in Settings > Player for slow internet.
