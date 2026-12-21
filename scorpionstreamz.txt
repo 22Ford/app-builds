@@ -1,4 +1,4 @@
-version=19
-name=1.9.9
-link=https://github.com/22Ford/app-builds/releases/download/streamz-1.9.9/ScorpionStreamz-1.9.9.apk
-notes=New Light mode: turns on by itself on Fire Sticks and older boxes so lists don't crash. See Settings > Player > Box power.
+version=20
+name=2.0.0
+link=https://github.com/22Ford/app-builds/releases/download/streamz-2.0.0/ScorpionStreamz-2.0.0.apk
+notes=Updates install more smoothly on newer TV boxes.
