@@ -1,4 +1,4 @@
-version=21
-name=2.0.1
-link=https://github.com/22Ford/app-builds/releases/download/streamz-2.0.1/ScorpionStreamz-2.0.1.apk
-notes=Updates install more smoothly on newer TV boxes.
+version=23
+name=2.0.3
+link=https://github.com/22Ford/app-builds/releases/download/streamz-2.0.3/ScorpionStreamz-2.0.3.apk
+notes=Screen layout fixes.
